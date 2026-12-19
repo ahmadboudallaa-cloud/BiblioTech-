@@ -33,8 +33,8 @@ Bibliotech/
 ├── README.md        # Documentation du projet
 │
 └── docs/
-    ├── erd.png      # Schéma relationnel exporté (à ajouter)
-    └── tests/       # Captures ou journal des tests (à ajouter)
+     └──erd.png      # Schéma relationnel exporté (à ajouter)
+
 Les fichiers erd.png et les éléments du dossier docs/tests/ sont à ajouter si tu les as exportés ou préparés.
 
 Modèle de données
